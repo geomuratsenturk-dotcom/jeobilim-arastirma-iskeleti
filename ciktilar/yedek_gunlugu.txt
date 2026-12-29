@@ -1477,3 +1477,14 @@ Yedek basariyla gonderildi.
 Pzt 28.12.2026 18:00:02.68 
 Degisiklikler bulundu, gonderiliyor... 
  M ciktilar/yedek_gunlugu.txt
+warning: in the working copy of 'ciktilar/yedek_gunlugu.txt', LF will be replaced by CRLF the next time Git touches it
+[main 80556cf] Otomatik gece yedegi
+ 1 file changed, 11 insertions(+)
+To https://github.com/geomuratsenturk-dotcom/jeobilim-arastirma-iskeleti.git
+   5c56d67..80556cf  main -> main
+Yedek basariyla gonderildi. 
+ 
+---------------------------------------------------------------- 
+Sal 29.12.2026 18:00:02.04 
+Degisiklikler bulundu, gonderiliyor... 
+ M ciktilar/yedek_gunlugu.txt
